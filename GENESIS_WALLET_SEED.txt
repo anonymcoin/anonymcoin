@@ -1,0 +1,55 @@
+====================================================================
+!!! PERIGO / WARNING - SEGREDO MAXIMO / MAXIMUM SECRET !!!
+====================================================================
+Este arquivo contem as SEEDS (mnemonicos) das carteiras genesis da
+Anonymcoin. QUEM TIVER ESTE ARQUIVO CONTROLA AS MOEDAS DO GENESIS
+(35.184372088831 COIN em cada rede) e pode gasta-las.
+Anyone with this file controls the genesis coins and can spend them.
+
+1. Mova este arquivo para OFFLINE (papel/pen drive guardado) AGORA.
+2. APAGUE este arquivo do repositorio e de qualquer ZIP/pacote antes
+   de distribuir o codigo. NUNCA envie, publique ou commite este arquivo.
+   Delete it from the repo and from any zip before distributing.
+3. Nunca digite as palavras em sites. Restaure somente na carteira
+   oficial Anonymcoin, conferindo se o endereco restaurado e igual
+   ao endereco publico abaixo.
+====================================================================
+
+Gerado em (generated): 2026-12-19 00:36:40 +0000
+Derivacao (walletapi.Generate_Keys_From_Seed): seed = spend secret;
+view secret = ScReduce32(Keccak256(seed)). Mnemonico: 25 palavras, English.
+Genesis coinbase: altura 0, unlock_time 60, valor exato 35184372088831
+unidades atomicas (35.184372088831 COIN) por rede.
+
+--------------------------------------------------------------------
+REDE / NETWORK: MAINNET
+--------------------------------------------------------------------
+Endereco publico (public address): QXKaoKCfdFHbgVzdHHdgx6cBDBfJssDUeHtYbRFUBQHYaFCvVpA7ewVit5iQjDEZK79vaJyq9swXsTgPdtJeE4kK2wy61KjxHn
+Spend public key: 2c7436672ccf5827136042b717d24dc445856def0364f8904c7fc46efbc6c227
+View public key:  32c353f3ecfa636f2abf0819e23559edeab66ff2669f8111706a2724f4336592
+Genesis block hash: 3bbd63ac19987f9ab536d29d46a66d0cbfb4fd3d809407337d91e55e6c124777
+Genesis tx hash:    b0bc8126f4ee961454f692b677ae721383617d845d4b6077a0e642e8fb3b3329
+Genesis nonce:      20260214
+
+SEED MNEMONICA MAINNET (25 palavras, English) - SEGREDO:
+plywood maze plus judge necklace injury salads kettle skater pinched sugar ruby avoid truth victim anecdote duplex origin mowing goes voucher afar otter paddles anecdote
+
+Spend secret / seed hex MAINNET - SEGREDO (mesmo segredo da seed):
+025e612432a6cdd9178de651568a4deb5a4b5b1045e324668b60e09afe4ec602
+
+--------------------------------------------------------------------
+REDE / NETWORK: TESTNET
+--------------------------------------------------------------------
+Endereco publico (public address): Qh2G2jaF8ddVmj8kY3Sx5i3g89bAk8Qdq9ViHC8YXVbPjnXuwsZ7VnvawnVcJWeEFmGSFzUPZbnP4jARAKaLbxWm9FfobzWitH
+Spend public key: 9c3ff8be88ac02edc1a1e482750ffd721436ceaf7c32c9d8b38222c27affcb8c
+View public key:  45628d5e07caf0f5f10e9b0e245c486397abdf1ea3fc127ed78be3cd9ad9c7df
+Genesis block hash: f13d0fc1f47ea30a2447a11e1fb98d69d2ec10818d8bb79832489ba0e8185d04
+Genesis tx hash:    f5cf3d7b7fd9cfaf3fb6a3e757dff7bfaa37194b22e5e149b6eed0c99f3ac4b2
+Genesis nonce:      20260215
+
+SEED MNEMONICA TESTNET (25 palavras, English) - SEGREDO:
+festival zigzags roles jostle tomorrow until symptoms magically knee banjo uncle romance usage kennel sulking toyed talent nasty certain daily siblings gyrate nasty nylon romance
+
+Spend secret / seed hex TESTNET - SEGREDO (mesmo segredo da seed):
+1aa4f4bb2a4dfe097526bdf37f8ec2d66e91f55b3830bcba968f8c989430e907
+

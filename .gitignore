@@ -1,0 +1,15 @@
+bin/
+mainnet/
+testnet/
+simnet/
+*.db
+*.ldb
+*.log
+*.wallet
+*.keys
+*.seed
+wallet/
+mempool.json
+peers.json
+ban_list.json
+.DS_Store
