@@ -26,8 +26,8 @@ import "github.com/deroproject/derosuite/crypto"
 // later hardforks can make it lower by 1 sec, say every 6 months or so, until the system reaches 3 secs
 // by that time, networking,space requirements  and cryptonote tx processing requiremtn will probably outgrow homeusers
 // since most mining nodes will be running in datacenter, 3 secs  blocks c
-const BLOCK_TIME = uint64(12)
-const BLOCK_TIME_hf4 = uint64(27)
+const BLOCK_TIME = uint64(1)
+const BLOCK_TIME_hf4 = uint64(1)
 
 // we are ignoring leap seconds from calculations
 
@@ -68,8 +68,8 @@ const MAX_CHAIN_HEIGHT = uint64(2147483648) // 2^31
 // no longer used for emission as our block sizes are now fixed
 const CRYPTONOTE_BLOCK_GRANTED_FULL_REWARD_ZONE = uint64(300000) // after this block size , reward calculated differently
 
-// max block deviation of 2 seconds is allowed
-const CRYPTONOTE_FUTURE_TIME_LIMIT = 2
+// max block deviation of 5 seconds is allowed for 1s blocks
+const CRYPTONOTE_FUTURE_TIME_LIMIT = 5
 
 // 1.25 MB block every 12 secs is equal to roughly 75 TX per second
 // if we consider side blocks, TPS increase to > 100 TPS
@@ -87,14 +87,14 @@ const MAX_MIXIN = 14 // <= 13,   14th will rejected
 // ATLANTIS FEE calculation constants are here
 const FEE_PER_KB = uint64(1000000000) // .001 dero per kb
 
-const MAINNET_BOOTSTRAP_DIFFICULTY = uint64(1000 * BLOCK_TIME_hf4)     // Anonymcoin fresh chain bootstrap ~1 KH/s AstroBWT
-const MAINNET_BOOTSTRAP_DIFFICULTY_hf4 = uint64(1000 * BLOCK_TIME_hf4) // Anonymcoin bootstrap ~1 KH/s (was 50 KH/s on Dero)
-const MAINNET_MINIMUM_DIFFICULTY = uint64(100 * BLOCK_TIME_hf4)        // Anonymcoin minimum ~100 H/s (was 5 KH/s on Dero)
+const MAINNET_BOOTSTRAP_DIFFICULTY = uint64(1000 * BLOCK_TIME_hf4)     // Anonymcoin fresh chain bootstrap ~1 KH/s AstroBWT (1s target)
+const MAINNET_BOOTSTRAP_DIFFICULTY_hf4 = uint64(1000 * BLOCK_TIME_hf4) // Anonymcoin bootstrap ~1 KH/s (1s target)
+const MAINNET_MINIMUM_DIFFICULTY = uint64(100 * BLOCK_TIME_hf4)        // Anonymcoin minimum ~100 H/s (1s target)
 
 // testnet bootstraps at 1 MH
 // const  TESTNET_BOOTSTRAP_DIFFICULTY = uint64(1000*1000*BLOCK_TIME)
-const TESTNET_BOOTSTRAP_DIFFICULTY = uint64(100 * BLOCK_TIME_hf4) // Anonymcoin testnet bootstrap ~100 H/s
-const TESTNET_MINIMUM_DIFFICULTY = uint64(10 * BLOCK_TIME_hf4)    // Anonymcoin testnet minimum ~10 H/s
+const TESTNET_BOOTSTRAP_DIFFICULTY = uint64(100 * BLOCK_TIME_hf4) // Anonymcoin testnet bootstrap ~100 H/s (1s target)
+const TESTNET_MINIMUM_DIFFICULTY = uint64(10 * BLOCK_TIME_hf4)    // Anonymcoin testnet minimum ~10 H/s (1s target)
 
 // HF5_HEIGHT removed: Anonymcoin starts directly at the AstroBWT version (4) with no later emission-kill fork.
 
@@ -127,7 +127,7 @@ var Mainnet = CHAIN_CONFIG{Name: "mainnet", // Anonymcoin mainnet (Iury Lee 2026
 	Network_ID:                       uuid.FromBytesOrNil([]byte{0x61, 0x6e, 0x6f, 0x6e, 0x79, 0x6d, 0x63, 0x6f, 0x69, 0x6e, 0x20, 0x32, 0x30, 0x32, 0x36, 0x01}), // "anonymcoin 2026\x01" - distinct from Dero
 	Public_Address_Prefix:            0xa110c,
 	Public_Address_Prefix_Integrated: 0x8110c,
-	P2P_Default_Port:                 31202,
+	P2P_Default_Port:                 31212,
 	RPC_Default_Port:                 31206,
 	Wallet_RPC_Default_Port:          31209,
 	Genesis_Nonce:                    20260214,
@@ -155,7 +155,7 @@ var Testnet = CHAIN_CONFIG{Name: "testnet", // Anonymcoin testnet
 	Network_ID:                       uuid.FromBytesOrNil([]byte{0x61, 0x6e, 0x6f, 0x6e, 0x79, 0x6d, 0x63, 0x6f, 0x69, 0x6e, 0x20, 0x32, 0x30, 0x32, 0x36, 0x02}),
 	Public_Address_Prefix:            0xa110d,
 	Public_Address_Prefix_Integrated: 0x8110d,
-	P2P_Default_Port:                 31303,
+	P2P_Default_Port:                 31313,
 	RPC_Default_Port:                 31306,
 	Wallet_RPC_Default_Port:          31309,
 	Genesis_Nonce:                    20260215,
@@ -187,3 +187,4 @@ const DYNAMIC_FEE_PER_KB_BASE_BLOCK_REWARD = uint64(1000000000000) // 1 * pow(10
 
 // mainnet has a remote daemon node, which can be used be default, if user provides a  --remote flag
 const REMOTE_DAEMON = "" // Anonymcoin has no default remote daemon (Dero remote daemon removed)
+```[cite: 1]
