@@ -32,14 +32,15 @@ const BLOCK_TIME_hf4 = uint64(1)
 // we are ignoring leap seconds from calculations
 
 // coin emiision related settings
-// Anonymcoin (COIN) hard cap: 10,000,000 COIN. Atomic unit is 10^12 per COIN,
-// so the cap in atomic units is 10^7 * 10^12 = 10^19 (fits in uint64).
-const COIN_MONEY_SUPPLY = uint64(10000000000000000000) // 10,000,000 COIN hard cap
+// Anonymcoin (COIN) initial supply cap: 10,000,000 COIN, followed by a perpetual
+// tail emission of 0.1 COIN per block (100,000,000,000 atomic units at 10^12).
+const COIN_MONEY_SUPPLY = uint64(10000000000000000000) // 10,000,000 COIN initial supply threshold
 const COIN_ATOMIC_UNITS = uint64(1000000000000)        // 10^12 atomic units per COIN
-const GENESIS_REWARD_ATOMIC = uint64(35184372088831)   // genesis tx output (35.184372088831 COIN), counted toward the cap
+const GENESIS_REWARD_ATOMIC = uint64(35184372088831)   // genesis tx output (35.184372088831 COIN), counted toward supply
 const COIN_EMISSION_SPEED_FACTOR = uint64(20)
 const COIN_DIFFICULTY_TARGET = uint64(120)          // this is a feeder to emission formula
-const COIN_FINAL_SUBSIDY_PER_MINUTE = uint64(0)     // Anonymcoin has no tail emission; reward reaches 0 at the cap
+const COIN_TAIL_EMISSION_ATOMIC = uint64(100000000000) // 0.1 COIN per block perpetual tail emission
+const COIN_FINAL_SUBSIDY_PER_MINUTE = COIN_TAIL_EMISSION_ATOMIC * (60 / BLOCK_TIME) // 6 COIN/min at 1s blocks
 const CRYPTONOTE_REWARD_BLOCKS_WINDOW = uint64(100) // last 100 blocks are used to create
 
 const MINER_TX_AMOUNT_UNLOCK = uint64(60)  // miner tx will need 60 blocks to mature
