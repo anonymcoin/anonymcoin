@@ -1,32 +1,11 @@
-# Binários e builds
-/bin/
-/build/
-/dist/
+# Binários compilados
 *.exe
 *.dll
 *.so
 *.dylib
-*.test
-*.out
-derod*
-dero-wallet*
-dero-miner*
-anonymcoin*
 
-# Dados da blockchain, logs e carteiras (NUNCA subir)
+# Dados locais de blockchain / testes
 mainnet/
 testnet/
 simulator/
 *.db
-*.ldb
-*.log
-*.wallet
-*.keys
-*.bak
-
-# Ambiente e IDE
-.env
-.vscode/
-.idea/
-.DS_Store
-vendor/
