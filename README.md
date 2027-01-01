@@ -15,7 +15,7 @@ preserved (see `LICENSE`, `license.txt`, `licenses/` and `README_DERO_ORIGINAL.m
 |---|---|---|
 | Ticker | COIN | COIN |
 | Proof-of-work | AstroBWT only (CryptoNight removed) | AstroBWT only |
-| Block time | 12 seconds | 12 seconds |
+| Block time | 1 second | 1 second |
 | Mining reward unlock (yellow -> green) | 10 blocks (~2 minutes) | 10 blocks (~2 minutes) |
 | Transfer unlock (yellow -> green) | 3 blocks (~36 seconds) | 3 blocks (~36 seconds) |
 | Total supply cap | 10,000,000 COIN | 10,000,000 COIN |
